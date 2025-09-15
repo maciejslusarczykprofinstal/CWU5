@@ -35,7 +35,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="D:\DANE\MACIEK\WWW\PROF_INSTAL\Mieszkancy\profinstal_web\.venv"
+VIRTUAL_ENV="D:\DANE\MACIEK\WWW_2025-09-15\backup\PROF_INSTAL\Mieszkancy\profinstal_web\.venv"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"
